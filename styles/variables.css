@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Variables CSS y Definición de Temas de Color (Claro / Oscuro)
+   ========================================================================== */
+
+:root {
+    --font-primary: 'Red Hat Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+
+    /* Tipografía y radios */
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1.125rem;
+    --radius-pill: 9999px;
+    --container-max: 1180px;
+    --transition-fast: 0.2s ease;
+    --transition-smooth: 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+
+    /* Tema Claro (por defecto) */
+    --bg-body: #f4f7fb;
+    --bg-surface: #ffffff;
+    --bg-surface-alt: #eef2f7;
+    --bg-navbar: rgba(255, 255, 255, 0.88);
+    --bg-stage: #0f172a;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border-color: rgba(15, 23, 42, 0.09);
+    --border-strong: rgba(15, 23, 42, 0.18);
+
+    /* Acentos */
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-soft: rgba(37, 99, 235, 0.1);
+    --accent-text: #ffffff;
+
+    /* Estados semánticos */
+    --pros-bg: rgba(16, 185, 129, 0.1);
+    --pros-border: rgba(16, 185, 129, 0.32);
+    --pros-text: #047857;
+    --contras-bg: rgba(239, 68, 68, 0.09);
+    --contras-border: rgba(239, 68, 68, 0.3);
+    --contras-text: #b91c1c;
+    --obs-bg: rgba(37, 99, 235, 0.09);
+    --obs-border: rgba(37, 99, 235, 0.28);
+    --obs-text: #1d4ed8;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+    --shadow-lg: 0 20px 45px rgba(15, 23, 42, 0.16);
+}
+
+[data-theme="dark"] {
+    --bg-body: #090e1a;
+    --bg-surface: #11192c;
+    --bg-surface-alt: #18233c;
+    --bg-navbar: rgba(17, 25, 44, 0.88);
+    --bg-stage: #060a12;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-color: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.2);
+
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --accent-soft: rgba(56, 189, 248, 0.14);
+    --accent-text: #090e1a;
+
+    --pros-bg: rgba(16, 185, 129, 0.14);
+    --pros-border: rgba(16, 185, 129, 0.4);
+    --pros-text: #6ee7b7;
+    --contras-bg: rgba(239, 68, 68, 0.14);
+    --contras-border: rgba(239, 68, 68, 0.4);
+    --contras-text: #fca5a5;
+    --obs-bg: rgba(56, 189, 248, 0.13);
+    --obs-border: rgba(56, 189, 248, 0.35);
+    --obs-text: #7dd3fc;
+
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 24px 55px rgba(0, 0, 0, 0.55);
+}

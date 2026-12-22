@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Diseño Adaptable (Responsive) para Tablets y Celulares
+   ========================================================================== */
+
+@media (max-width: 900px) {
+    .detail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-image-panel {
+        min-height: 280px;
+    }
+
+    .carousel-slide {
+        height: 360px;
+    }
+
+    .carousel-watch-img {
+        max-height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 0.9rem;
+    }
+
+    .btn-label {
+        display: none;
+    }
+
+    .btn {
+        padding: 0.5rem 0.65rem;
+    }
+
+    .carousel-slide {
+        height: 280px;
+    }
+
+    .carousel-watch-img {
+        max-height: 250px;
+    }
+
+    .carousel-nav-btn {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+
+    .pros-contras-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-info-panel {
+        padding: 1.25rem;
+    }
+
+    .functions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .thumb-btn {
+        flex: 0 0 96px;
+    }
+}
