@@ -279,8 +279,8 @@ const watchCollection=[
         "Foto":"Img/tommyhilfiger/tommyhilfiger_2.jpg",
         "Tipo":"Analógico",
         "Pros":"Reloj de vestir, brillate de metal",
-        "Contras":"Pesado",
-        "Observaciones":"Reloj honesto, regalo de navidad",
+        "Contras":"Fecha pequeña, bisel estático, agujas sin lumen",
+        "Observaciones":"Pesado, regalo de aniversario",
         "Funciones" : {
             "Luz":"No",
             "Calendario":"No",
