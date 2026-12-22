@@ -245,13 +245,13 @@ const watchCollection=[
             "Dual Time":"World Time",
             "Cronógrafo":"24 hrs",
             "Temporizador":"Si",
-            "Alarma":"3 alarmas",
+            "Alarma":"No",
             "Mute": "Si",
-            "DST (Daylight Saving Time)":"Si",
+            "DST (Daylight Saving Time)":"No",
             "Water Resist":"100 mts."
         }    
     },
-        {
+    {
         "Modelo": "Sin serie",
         "Movimiento":"Cuarzo",
         "Marca":"Tommy Hilfiger",
@@ -259,6 +259,27 @@ const watchCollection=[
         "Tipo":"Analógico",
         "Pros":"Reloj de vestir",
         "Contras":"Dial opaco",
+        "Observaciones":"Reloj con fecha, regalo de aniversario",
+        "Funciones" : {
+            "Luz":"No",
+            "Calendario":"Si",
+            "Dual Time":"No",
+            "Cronógrafo":"No",
+            "Temporizador":"No",
+            "Alarma":"No",
+            "Mute": "No",
+            "DST (Daylight Saving Time)":"No",
+            "Water Resist":"30 mts."
+        }    
+    },
+    {
+        "Modelo": "Sin serie",
+        "Movimiento":"Cuarzo",
+        "Marca":"Tommy Hilfiger",
+        "Foto":"Img/tommyhilfiger/tommyhilfiger_2.jpg",
+        "Tipo":"Analógico",
+        "Pros":"Reloj de vestir, brillate de metal",
+        "Contras":"Pesado",
         "Observaciones":"Reloj honesto, regalo de navidad",
         "Funciones" : {
             "Luz":"No",
